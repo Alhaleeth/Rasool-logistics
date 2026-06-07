@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Services - RASOOL SHIPPING & TRADING - DUBAI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <style>
+        :root {
+            --primary-color: #1a3a6c;
+            --secondary-color: #e63946;
+            --accent-color: #f1faee;
+            --text-dark: #2d3748;
+            --text-light: #f8f9fa;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        
+        .navbar {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #2a5298 100%) !important;
+            box-shadow: var(--shadow);
+            padding: 0.5rem 0;
+        }
+        
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            color: var(--text-light) !important;
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+        
+        .navbar-brand img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 15px;
+            border: 2px solid var(--accent-color);
+        }
+        
+        .nav-link {
+            color: var(--text-light) !important;
+            font-weight: 500;
+            margin: 0 10px;
+            padding: 8px 15px !important;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .hero-section {
+            position: relative;
+            height: 450px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            border-radius: 10px;
+        }
+        
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.7);
+        }
+        
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+            width: 80%;
+        }
+        
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .content-section {
+            background-color: white;
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--secondary-color);
+        }
+        
+        .accordion-item {
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .accordion-button {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #2a5298 100%);
+            color: white;
+            font-weight: 600;
+            padding: 15px 20px;
+            border: none;
+        }
+        
+        .accordion-button:not(.collapsed) {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #2a5298 100%);
+            color: white;
+            box-shadow: none;
+        }
+        
+        .accordion-button::after {
+            filter: brightness(0) invert(1);
+        }
+        
+        .accordion-body {
+            padding: 20px;
+            background-color: #f8f9fa;
+            font-size: 15px;
+        }
+        
+        .service-icon {
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .service-highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .highlight-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .highlight-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .highlight-title {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 30px 0 15px;
+            margin-top: 40px;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        
+        .footer-section {
+            flex: 0 0 30%;
+            margin-bottom: 20px;
+        }
+        
+        .footer-title {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            position: relative;
+            padding-bottom: 8px;
+        }
+        
+        .footer-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--secondary-color);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            
+            .service-highlights {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-section {
+                flex: 0 0 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="./index.html">
+                <img src="./images/logo.jpg" alt="RASOOL SHIPPING & TRADING logo">
+                RASOOL SHIPPING & TRADING
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./company.html">COMPANY</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./service.html">SERVICES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./contact.html">CONTACT</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <img src="./images/aircargo1.avif" alt="Air cargo services" class="hero-image">
+            <div class="hero-content">
+                <h1 class="hero-title">Our Services</h1>
+            </div>
+        </div>
+
+        <!-- Content Section -->
+        <div class="content-section">
+            <h2 class="section-title">COMPREHENSIVE LOGISTICS SOLUTIONS</h2>
+            <p>Rasool Shipping & Trading Services is an international freight forwarder established in 2024. Starting with a basic structure in 2020, Rasool commenced full scale operations in January 2023. A dedicated task force of experienced professionals initiated this venture.</p>
+            
+            <p>As an International freight forwarding company, Rasool operations encompass all aspects of the business including Air/Ocean/Land Transport both inbound & outbound, providing end-to-end logistics solutions for our clients worldwide.</p>
+            
+            <div class="service-highlights">
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3 class="highlight-title">Global Network</h3>
+                    <p>Extensive international connections for seamless worldwide shipping</p>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="highlight-title">Quality Assurance</h3>
+                    <p>Commitment to excellence in all our services and operations</p>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="highlight-title">Dedicated Support</h3>
+                    <p>Professional team providing personalized service for each client</p>
+                </div>
+            </div>
+
+            <!-- Services Accordion -->
+            <h2 class="section-title">OUR SERVICES</h2>
+            
+            <div class="accordion accordion-flush" id="servicesAccordion">
+                <!-- Air Freight -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#airFreight" aria-expanded="false" aria-controls="airFreight">
+                            <i class="fas fa-plane service-icon"></i> AIR FREIGHT
+                        </button>
+                    </h2>
+                    <div id="airFreight" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                        <div class="accordion-body">
+                            <p>Assurance is a key word for us at RST. For any type of International cargo you can leave your worries to us. Whether it is small volumes or hiring a chartered plane, it is our assurance that things will be managed professionally and commitments kept.</p>
+                            <p>We also handle inbound freight from USA, virtually the entire Europe, China and the sub continent with efficiency and reliability.</p>
+                            <ul>
+                                <li>Express air freight services</li>
+                                <li>Charter flight arrangements</li>
+                                <li>Consolidation services</li>
+                                <li>Dangerous goods handling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sea Freight -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#seaFreight" aria-expanded="false" aria-controls="seaFreight">
+                            <i class="fas fa-ship service-icon"></i> SEA FREIGHT
+                        </button>
+                    </h2>
+                    <div id="seaFreight" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                        <div class="accordion-body">
+                            <p>When it comes to sea freight, RST goes the extra mile to ensure that all operations are managed as per the commitment given. Our professional staff eagerly takes on the task at hand and sees it through to final culmination.</p>
+                            <p>We coordinate the movements of full container load (FCL) to international ports and lesser loads to the destination of your choice with precision and care.</p>
+                            <p>We handle sea cargo, whether it is containers, break bulk, flat racks, LCL and gateway consolidations, HAZMAT, or import/export efficiently and with minimum fuss.</p>
+                            <p><strong>Inbound freight origins:</strong> USA, Germany, Italy, U.K., Spain, France, Scandinavian countries, China, and the sub continent.</p>
+                            <p><strong>Outbound destinations:</strong> GCC Countries, Middle East, Africa, Europe and USA.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Land Freight -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#landFreight" aria-expanded="false" aria-controls="landFreight">
+                            <i class="fas fa-truck service-icon"></i> LAND FREIGHT
+                        </button>
+                    </h2>
+                    <div id="landFreight" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                        <div class="accordion-body">
+                            <p>Whether it is heavy, oversized, or unconventional cargo, professionals at RST can handle anything as far as land freight is concerned. We ensure it arrives as per the committed schedule anywhere in the region.</p>
+                            <p>RST offers land freight to most of the GCC countries like Kuwait, Qatar and Saudi Arabia with reliable and timely service.</p>
+                            <p>We also have a specialized LTL (Less Than Truckload) service to Iraq for DDP shipments, providing cost-effective solutions for smaller cargo volumes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Overland Transport -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#overlandTransport" aria-expanded="false" aria-controls="overlandTransport">
+                            <i class="fas fa-road service-icon"></i> OVERLAND TRANSPORT
+                        </button>
+                    </h2>
+                    <div id="overlandTransport" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                        <div class="accordion-body">
+                            <p>RST's special LTL (less than truckload) service from Dubai to Iraq has some unique features:</p>
+                            <ul>
+                                <li>Weekly service from Dubai to Basra</li>
+                                <li>Very short transit time of only 10 days providing door-to-door service</li>
+                                <li>Priced attractively and competitively when compared to Air or Sea freight</li>
+                                <li>Professional handling and tracking throughout the journey</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Warehousing Facility -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#warehousing" aria-expanded="false" aria-controls="warehousing">
+                            <i class="fas fa-warehouse service-icon"></i> WAREHOUSING FACILITY
+                        </button>
+                    </h2>
+                    <div id="warehousing" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                        <div class="accordion-body">
+                            <p>The RST's warehousing management is handled by trained, experienced and certified professionals. We ensure that the service offered is one of a kind. Special attention is given to the loading and unloading processes.</p>
+                            <p>Our warehouse personnel ensure with their expertise and professionalism that the goods are delivered intact and on time to the destination, whether domestic or international as chosen by the client.</p>
+                            <p>Since our systems are well honed and integrated, the flow of the freight is done through proper supply chain management, thereby reducing costs and enhancing productivity for our clients.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Clearing & Forwarding -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#clearingForwarding" aria-expanded="false" aria-controls="clearingForwarding">
+                            <i class="fas fa-file-contract service-icon"></i> CLEARING & FORWARDING
+                        </button>
+                    </h2>
+                    <div id="clearingForwarding" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                        <div class="accordion-body">
+                            <p>Clearing and forwarding is one of the mainstays of RST. Import or export either by sea, air or land, RST has the complete competence to take care of the entire undertaking.</p>
+                            <p>As Clearing Agents our staff keeps updated about the various rules and regulations to handle the freight with speedy processing and compliance.</p>
+                            <p>An extensive network of agents internationally helps us route the freight with proficient ease. Whether the shipment is single or multiple or project cargo we will handle your goods worldwide, from a foreign origin to the final consignee.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Forwarding -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#projectForwarding" aria-expanded="false" aria-controls="projectForwarding">
+                            <i class="fas fa-hard-hat service-icon"></i> PROJECT FORWARDING
+                        </button>
+                    </h2>
+                    <div id="projectForwarding" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                        <div class="accordion-body">
+                            <p>With professionals in this field, movement of heavy weight cargo is done with expertise and ease. Whether it is large land rig, manufacturing plant, mining or construction equipment, we will help you navigate the complexities with expertise.</p>
+                            <p>RST has the capability to handle intricate logistics challenges and can help the client with complete rational analysis from planning to execution.</p>
+                            <p>Our team works closely with the client on transportation, site surveys at all levels, advising on blocking and handling techniques for specialized cargo.</p>
+                            <p>Full and slot chartering can be arranged to reduce costs. Rolling stock cargo is advised in movement using RO/RO vessels for efficiency.</p>
+                            <p>Our team has the requisite experience in moving large cargo and arranging all necessary road permits for oversized shipments.</p>
+                            <p>Our project movement expertise extends to countries like Iraq, Afghanistan, Sudan, CIS countries and GCC countries, moving earth moving equipment for construction of oil refineries, complete oil rigs, armored vehicles, and out-of-gauge freight like industrial tanks and allied equipment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Dubai, United Arab Emirates</p>
+                    <p><i class="fas fa-phone"></i> +971 4 XXX XXXX</p>
+                    <p><i class="fas fa-envelope"></i> info@rasoolshipping.com</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./company.html">About Us</a></li>
+                        <li><a href="./service.html">Services</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Our Services</h3>
+                    <ul class="list-unstyled">
+                        <li>Ocean Freight</li>
+                        <li>Air Freight</li>
+                        <li>Land Transport</li>
+                        <li>Customs Clearance</li>
+                        <li>Warehousing</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>COPYRIGHTS RESERVED 2025 - RASOOL SHIPPING & TRADING LLC SERVICES</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
